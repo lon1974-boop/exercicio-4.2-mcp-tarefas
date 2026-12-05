@@ -2,7 +2,7 @@ import httpx
 from mcp.server.fastmcp import FastMCP
 
 API_URL = "http://localhost:8000"
-mcp = FastMCP("tarefas-mcp")
+mcp = FastMCP("tarefas-mcp", log_level="WARNING")
 Tarefa = dict[str, int | str | bool]
 
 
